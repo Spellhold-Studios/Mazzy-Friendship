@@ -659,7 +659,7 @@ IF ~Global("I#MazzyFriendTalks","GLOBAL",15)~ m8.0
   + ~InParty("Cernd") !Dead("Cernd")~ + @245 DO ~IncrementGlobal("I#MazzyFriendTalks","GLOBAL",1)~ + m8.1c
   + ~InParty("Edwin") !Dead("Edwin")~ + @246 DO ~IncrementGlobal("I#MazzyFriendTalks","GLOBAL",1)~ + m8.1h
   + ~InParty("Haerdalis") !Dead("Haerdalis")~ + @247 DO ~IncrementGlobal("I#MazzyFriendTalks","GLOBAL",1)~ + m8.1c
-  + ~InParty("Imoen") !Dead("Imoen")~ + @248 DO ~IncrementGlobal("I#MazzyFriendTalks","GLOBAL",1)~ + m8.1b
+  + ~InParty("Imoen2") !Dead("Imoen2")~ + @248 DO ~IncrementGlobal("I#MazzyFriendTalks","GLOBAL",1)~ + m8.1b
   + ~InParty("Jaheira") !Dead("Jaheira")~ + @249 DO ~IncrementGlobal("I#MazzyFriendTalks","GLOBAL",1)~ + m8.1b
   + ~InParty("Jan") !Dead("Jan")~ + @250 DO ~IncrementGlobal("I#MazzyFriendTalks","GLOBAL",1)~ + m8.1d
   + ~InParty("Keldorn") !Dead("Keldorn")~ + @251 DO ~IncrementGlobal("I#MazzyFriendTalks","GLOBAL",1)~ + m8.1c
@@ -838,7 +838,7 @@ IF ~Global("I#MazzyFriendTalks","GLOBAL",17)~ m9.0
   ++ @314 DO ~IncrementGlobal("I#MazzyFriendTalks","GLOBAL",1)~ + m9.1
   ++ @315 DO ~IncrementGlobal("I#MazzyFriendTalks","GLOBAL",1)~ + m9.2
   ++ @316 DO ~IncrementGlobal("I#MazzyFriendTalks","GLOBAL",1)~ + m9.3
-  ++ @317 + m9.4
+  ++ @317 DO ~IncrementGlobal("I#MazzyFriendTalks","GLOBAL",1)~ + m9.4
   IF ~InParty("Imoen2") !StateCheck("Imoen2",CD_STATE_NOTVALID)~ DO ~IncrementGlobal("I#MazzyFriendTalks","GLOBAL",1)~ EXTERN IMOEN2J I#MazImoen
 END
 
