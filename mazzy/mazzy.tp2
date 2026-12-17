@@ -12,7 +12,7 @@ BACKUP ~mazzy/backup~
 SUPPORT ~http://www.shsforums.net/forum/573-mazzy-friendship/~
 
 // Version
-VERSION ~v3.5~
+VERSION ~v3.6~
 
 // Readme
 README ~mazzy/mazzyfriendship-readme-%LANGUAGE%.html~ ~mazzy/mazzyfriendship-readme-english.html~
