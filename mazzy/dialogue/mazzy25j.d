@@ -82,10 +82,10 @@ END
 // Mazzy ToB 2
 IF ~Global("I#MazzyToBFriendTalks","GLOBAL",3)~ m2.0
   SAY @27
-  ++ @28 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1) RealSetGlobalTimer("I#MazzyToBFriendTalksTimerTimer","GLOBAL",5400)~ + m2.1
-  ++ @29 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1) RealSetGlobalTimer("I#MazzyToBFriendTalksTimerTimer","GLOBAL",5400)~ + m2.2
-  ++ @30 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1) RealSetGlobalTimer("I#MazzyToBFriendTalksTimerTimer","GLOBAL",5400)~ + m2.2a
-  ++ @31 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1) RealSetGlobalTimer("I#MazzyToBFriendTalksTimerTimer","GLOBAL",5400)~ + m2.3
+  ++ @28 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1) RealSetGlobalTimer("I#MazzyToBFriendTalksTimer","GLOBAL",5400)~ + m2.1
+  ++ @29 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1) RealSetGlobalTimer("I#MazzyToBFriendTalksTimer","GLOBAL",5400)~ + m2.2
+  ++ @30 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1) RealSetGlobalTimer("I#MazzyToBFriendTalksTimer","GLOBAL",5400)~ + m2.2a
+  ++ @31 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1) RealSetGlobalTimer("I#MazzyToBFriendTalksTimer","GLOBAL",5400)~ + m2.3
 END
 
 IF ~~ m2.1
@@ -155,10 +155,10 @@ END
 // Mazzy ToB 3
 IF ~Global("I#MazzyToBFriendTalks","GLOBAL",5)~ m3.0
   SAY @51
-  ++ @52 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1) RealSetGlobalTimer("I#MazzyToBFriendTalksTimerTimer","GLOBAL",5400)~ + m3.1
-  ++ @53 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1) RealSetGlobalTimer("I#MazzyToBFriendTalksTimerTimer","GLOBAL",5400)~ + m3.1
-  + ~!Class(Player1,CLERIC_ALL)~ + @54 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1) RealSetGlobalTimer("I#MazzyToBFriendTalksTimerTimer","GLOBAL",5400)~ + m3.2
-  ++ @55 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1) RealSetGlobalTimer("I#MazzyToBFriendTalksTimerTimer","GLOBAL",5400)~ + m3.3
+  ++ @52 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1)~ + m3.1
+  ++ @53 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1)~ + m3.1
+  + ~!Class(Player1,CLERIC_ALL)~ + @54 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1)~ + m3.2
+  ++ @55 DO ~IncrementGlobal("I#MazzyToBFriendTalks","GLOBAL",1)~ + m3.3
 END
 
 IF ~~ m3.1

@@ -1,4 +1,4 @@
-![Latest Release](https://img.shields.io/github/v/release/SpellholdStudios/MazzyFriendship?include_prereleases&color=darkred)<a name="top" id="top"> </a>
+![Latest Release](https://img.shields.io/github/v/release/Spellhold-Studios/Mazzy-Friendship?include_prereleases&color=darkred)<a name="top" id="top"> </a>
 ![Platform](https://img.shields.io/static/v1?label=platform&message=windows%20%7C%20macos%20%7C%20linux&color=informational)
 ![Language](https://img.shields.io/static/v1?label=language&message=English%20%7C%20French%20%7C%20German%20%7C%20Russian%20%7C%20Chinese&color=limegreen)
 
@@ -130,7 +130,7 @@ A: ... no. :laughing:
 - AL|EN: Wrote process which automatically provides Windows, Linux and Mac versions in the same archive file.
 - French translation: Ixion.
 - German translation: Deutsche Uebersetzung vom Kerzenburgforum.
-- Chinese translation: Merzbau.
+- Chinese translation: Merzbau (corrections by yoshimo0417).
 - Russian translation: Evilkiss & Arcanecoast.ru.
 
 ## 
@@ -156,6 +156,13 @@ A: ... no. :laughing:
 
 
 ## <a name="versions" id="versions"></a>Versions History
+
+##### Version 3.6
+
+- Fixed a reply that could make the conversation after Bodhi repeat and block the Suldanessellar talk.
+- Restored the option to name Imoen as the cook when she is in the party.
+- Restored the intended delay between the second and third Throne of Bhaal talks.
+- Updated the Simplified Chinese installer and translation thanks to yoshimo0417, building on Merzbau&#39;s translation.
 
 ##### Version 3.5 (February 15, 2020)
 
